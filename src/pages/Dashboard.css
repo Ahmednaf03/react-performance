@@ -1,0 +1,111 @@
+/* =========================================
+   Layout
+========================================= */
+
+.dashboard-container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;   /* horizontal */
+  align-items: flex-start;   /* vertical */
+
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+
+.dashboard-card {
+
+    width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;  
+  padding: 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* =========================================
+   Sections
+========================================= */
+
+.section {
+  margin: 30px 0;
+}
+
+/* =========================================
+   Controls (Search + Refresh)
+========================================= */
+
+.controls {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* Search Input */
+
+.controls input {
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  outline: none;
+  min-width: 280px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+
+  color: #e2e8f0;
+  font-size: 0.95rem;
+
+  transition: all 0.25s ease;
+}
+
+.controls input::placeholder {
+  color: rgba(226, 232, 240, 0.5);
+}
+
+.controls input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================
+   Dashboard Buttons (Scoped Only)
+========================================= */
+
+.dashboard-card button {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.dashboard-card button:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================================
+   Patient Grid
+========================================= */
+
+.patient-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px;
+  margin-top: 50px;
+}
